@@ -32,7 +32,9 @@ It is intentionally minimal: use it as a foundation, delete the sample feature, 
 | Area | Technology | Version |
 | --- | --- | --- |
 | Language | Kotlin Multiplatform | 2.3.21 |
-| UI | Compose Multiplatform (Material 3) | 1.10.3 (1.9.0) |
+| UI | Compose Multiplatform (plugin, runtime, foundation, ui) | 1.10.3 |
+| UI | Compose Material 3 | 1.9.0 |
+| UI | Material icons (core) | 1.7.3 |
 | Native iOS UI | SwiftUI | Xcode 26 (tested with 26.1) |
 | Build | Android Gradle Plugin / Gradle wrapper | 8.13.2 / 8.14.9 |
 | DI | Koin (BOM) | 4.2.2 |
