@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon foreground: a task card with one checked row. Generated to match iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Drawn in 1024-unit space and scaled into the 72dp visible area (inset 18dp). -->
+    <group android:translateX="18" android:translateY="18" android:scaleX="0.0703125" android:scaleY="0.0703125">
+        <path android:fillColor="#F5FFFFFF" android:pathData="M284,232 H740 A72,72 0 0 1 812,304 V720 A72,72 0 0 1 740,792 H284 A72,72 0 0 1 212,720 V304 A72,72 0 0 1 284,232 Z" />
+        <path android:fillColor="#006A60" android:pathData="M304,348 H348 A22,22 0 0 1 370,370 V414 A22,22 0 0 1 348,436 H304 A22,22 0 0 1 282,414 V370 A22,22 0 0 1 304,348 Z" />
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="16" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M302,392 L320,412 L352,370" />
+        <path android:fillColor="#9EF2E4" android:pathData="M428,374 H692 A18,18 0 0 1 710,392 V392 A18,18 0 0 1 692,410 H428 A18,18 0 0 1 410,392 V392 A18,18 0 0 1 428,374 Z" />
+        <path android:strokeColor="#8C4A635F" android:strokeWidth="12" android:pathData="M306,494 H346 A18,18 0 0 1 364,512 V552 A18,18 0 0 1 346,570 H306 A18,18 0 0 1 288,552 V512 A18,18 0 0 1 306,494 Z" />
+        <path android:fillColor="#CCE8E2" android:pathData="M428,514 H732 A18,18 0 0 1 750,532 V532 A18,18 0 0 1 732,550 H428 A18,18 0 0 1 410,532 V532 A18,18 0 0 1 428,514 Z" />
+        <path android:strokeColor="#8C4A635F" android:strokeWidth="12" android:pathData="M306,634 H346 A18,18 0 0 1 364,652 V692 A18,18 0 0 1 346,710 H306 A18,18 0 0 1 288,692 V652 A18,18 0 0 1 306,634 Z" />
+        <path android:fillColor="#CCE8E2" android:pathData="M428,654 H652 A18,18 0 0 1 670,672 V672 A18,18 0 0 1 652,690 H428 A18,18 0 0 1 410,672 V672 A18,18 0 0 1 428,654 Z" />
+    </group>
+</vector>

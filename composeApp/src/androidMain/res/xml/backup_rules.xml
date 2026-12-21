@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Auto Backup rules for Android 6-11 (API 23-30).
+    The template keeps tasks in memory, so nothing is backed up yet. When you add storage, include
+    what should survive a reinstall or a new device, and exclude secrets such as auth tokens, e.g.:
+        <include domain="database" path="app.db" />
+        <exclude domain="sharedpref" path="secure_prefs.xml" />
+    Keep this file in step with data_extraction_rules.xml.
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="." />
+    <exclude domain="database" path="." />
+    <exclude domain="file" path="." />
+</full-backup-content>

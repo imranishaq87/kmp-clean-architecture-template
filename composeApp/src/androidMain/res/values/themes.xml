@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Window theme shown before Compose draws its first frame. Its background matches
+        AppTheme's light background (Theme.kt), and values-night/themes.xml matches the dark one,
+        so the app doesn't flash white when the system is in dark mode.
+    -->
+    <style name="Theme.App" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+</resources>

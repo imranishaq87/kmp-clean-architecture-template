@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed (monochrome) app icon: the card's rows only; the launcher tints it. Generated to match iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Drawn in 1024-unit space and scaled into the 72dp visible area (inset 18dp). -->
+    <group android:translateX="18" android:translateY="18" android:scaleX="0.0703125" android:scaleY="0.0703125">
+        <path android:fillColor="#FFFFFF" android:pathData="M304,348 H348 A22,22 0 0 1 370,370 V414 A22,22 0 0 1 348,436 H304 A22,22 0 0 1 282,414 V370 A22,22 0 0 1 304,348 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M428,374 H692 A18,18 0 0 1 710,392 V392 A18,18 0 0 1 692,410 H428 A18,18 0 0 1 410,392 V392 A18,18 0 0 1 428,374 Z" />
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="12" android:pathData="M306,494 H346 A18,18 0 0 1 364,512 V552 A18,18 0 0 1 346,570 H306 A18,18 0 0 1 288,552 V512 A18,18 0 0 1 306,494 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M428,514 H732 A18,18 0 0 1 750,532 V532 A18,18 0 0 1 732,550 H428 A18,18 0 0 1 410,532 V532 A18,18 0 0 1 428,514 Z" />
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="12" android:pathData="M306,634 H346 A18,18 0 0 1 364,652 V692 A18,18 0 0 1 346,710 H306 A18,18 0 0 1 288,692 V652 A18,18 0 0 1 306,634 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M428,654 H652 A18,18 0 0 1 670,672 V672 A18,18 0 0 1 652,690 H428 A18,18 0 0 1 410,672 V672 A18,18 0 0 1 428,654 Z" />
+    </group>
+</vector>
