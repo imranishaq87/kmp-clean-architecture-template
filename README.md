@@ -392,7 +392,7 @@ Swift code does not reference the Kotlin package, so iOS only needs step 3. Run 
 
 - Tasks live in memory and are lost when the app restarts.
 - The two iOS tabs use separate `TasksViewModel` instances that share one repository, so changes in one tab appear in the other.
-- There is no CI workflow yet; run the tests locally (see [Testing](#testing)).
+- CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs the Android unit tests (including the shared and architecture tests), Android lint, the debug build, and the shared tests on an iOS simulator, for pushes and pull requests to `main`. The Swift XCTest and XCUITest suites and release builds are not run in CI; run them locally (see [Testing](#testing)).
 - iOS Release builds and App Store archives have not been tested; only Debug builds on the simulator and a device have.
 - Some newer dependency versions are held back to keep Intel Macs and Android lint working (see [Tech stack](#tech-stack)).
 - The sample app's own version (`versionName` on Android, `CFBundleShortVersionString` on iOS) starts at 1.0.0 and is separate from the template's release version in [CHANGELOG.md](CHANGELOG.md). Set it for your own app.
@@ -403,7 +403,6 @@ Swift code does not reference the Kotlin package, so iOS only needs step 3. Run 
 - Networking with Ktor
 - Navigation
 - Multi-module split (per layer or per feature)
-- CI workflow
 - Screenshot tests
 - Desktop and web targets
 

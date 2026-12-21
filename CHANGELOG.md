@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-Nothing yet.
+### Added
+
+- GitHub Actions CI: Android unit tests (shared and architecture tests included), Android lint and the debug build on Ubuntu, and the shared tests on an iOS simulator on macOS, for pushes and pull requests to `main`.
 
 ## [0.1.0] - 2026-12-21
 
