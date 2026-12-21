@@ -2,6 +2,7 @@
 
 A Kotlin Multiplatform starter template featuring Clean Architecture, MVI, Compose Multiplatform, native SwiftUI integration, Koin dependency injection, and comprehensive testing.
 
+[![CI](https://github.com/imranishaq87/kmp-clean-architecture-template/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/imranishaq87/kmp-clean-architecture-template/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.3.21-7F52FF.svg?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![Compose Multiplatform](https://img.shields.io/badge/Compose%20Multiplatform-1.10.3-4285F4.svg)](https://www.jetbrains.com/compose-multiplatform/)
