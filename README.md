@@ -14,6 +14,22 @@ This template gives you a small but complete, working app (a task list) that dem
 
 It is intentionally minimal: use it as a foundation, delete the sample feature, and build yours.
 
+## Screenshots
+
+The sample task list with its three seeded tasks, captured from the debug builds running on an Android emulator and an iOS simulator.
+
+**Android** (Compose Multiplatform, Android 16 emulator)
+
+| Light theme | Dark theme |
+| --- | --- |
+| <img src="docs/screenshots/android-tasks-light.png" alt="Android task list in the light theme" width="260"> | <img src="docs/screenshots/android-tasks-dark.png" alt="Android task list in the dark theme" width="260"> |
+
+**iOS** (iPhone 15 simulator, iOS 18.3)
+
+| Shared UI tab (Compose Multiplatform) | SwiftUI tab (native, same shared ViewModel) |
+| --- | --- |
+| <img src="docs/screenshots/ios-shared-ui.png" alt="iOS Shared UI tab showing the Compose task list" width="260"> | <img src="docs/screenshots/ios-swiftui.png" alt="iOS SwiftUI tab showing the native task list" width="260"> |
+
 ## Features
 
 - Clean Architecture with three layers (`domain`, `data`, `presentation`) and a strict dependency direction.
